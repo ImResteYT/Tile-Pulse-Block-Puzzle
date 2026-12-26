@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "github",
+  "start_url": "https://imresteyt.github.io/Tile-Pulse-Block-Puzzle/",
+  "theme_color": "#ffffff"
+}
